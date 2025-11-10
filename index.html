@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1 id="title">Guess a Number </h1>
+    <div class="container">
+        <label for="dificulty">Choose dificulty</label>
+        <select id="dificulty" class="difSelect">
+            <option value="10">Easy (1-10)</option>
+            <option value="50">Medium (1-50)</option>
+            <option value="100">Hard (1-100)</option>
+        </select>
+        <input id="inputGuess" type="number">
+        <button id="submitGuess" type="submit">Submit</button>
+        <div id="message"></div>
+        <div id="stats"></div>
+    </div>
+</body>
+</html>
